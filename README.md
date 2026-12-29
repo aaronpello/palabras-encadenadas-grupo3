@@ -95,3 +95,4 @@ más de dos horas y media.
 ## Equipo
 
 - Álvaro Martín Navas - [@alvaromrtnnn](https://github.com/alvaromrtnnn)
+- Aarón Fernández-Pello San Román - [@aaronpello](https://github.com/aaronpello)
